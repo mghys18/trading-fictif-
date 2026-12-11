@@ -178,5 +178,119 @@
   "date": "2026-12-10",
   "result": "pas de signal",
   "detail": "no close above the range high $155.38 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "APP",
+  "date": "2026-12-11",
+  "result": "pas de signal",
+  "detail": "no close above the range high $455.90 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "MOD",
+  "date": "2026-12-11",
+  "entry_time": "9:50 AM",
+  "entry": 253.41,
+  "stop": 253.04,
+  "target": 254.15,
+  "risk_per_share": 0.37,
+  "shares": 2,
+  "result": "sortie 15:55",
+  "exit": 253.19,
+  "exit_bar": "15:50",
+  "pnl_usd": -0.44,
+  "r": -0.59
+ },
+ {
+  "symbol": "HUM",
+  "date": "2026-12-11",
+  "result": "pas de signal",
+  "detail": "no close above the range high $427.81 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "INSM",
+  "date": "2026-12-11",
+  "result": "pas de signal",
+  "detail": "no close above the range high $170.69 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "VKTX",
+  "date": "2026-12-11",
+  "entry_time": "9:55 AM",
+  "entry": 41.15,
+  "stop": 39.85,
+  "target": 43.75,
+  "risk_per_share": 1.3,
+  "shares": 7,
+  "result": "stop",
+  "exit": 39.85,
+  "exit_bar": "11:15",
+  "pnl_usd": -9.1,
+  "r": -1.0
+ },
+ {
+  "symbol": "RKT",
+  "date": "2026-12-11",
+  "entry_time": "9:55 AM",
+  "entry": 15.47,
+  "stop": 15.24,
+  "target": 15.93,
+  "risk_per_share": 0.23,
+  "shares": 33,
+  "result": "sortie 15:55",
+  "exit": 15.53,
+  "exit_bar": "15:50",
+  "pnl_usd": 1.98,
+  "r": 0.26
+ },
+ {
+  "symbol": "CPRT",
+  "date": "2026-12-11",
+  "entry_time": "11:45 AM",
+  "entry": 32.35,
+  "stop": 32.04,
+  "target": 32.97,
+  "risk_per_share": 0.31,
+  "shares": 15,
+  "result": "stop",
+  "exit": 32.04,
+  "exit_bar": "15:50",
+  "pnl_usd": -4.65,
+  "r": -1.0
+ },
+ {
+  "symbol": "BAH",
+  "date": "2026-12-11",
+  "entry_time": "10:25 AM",
+  "entry": 109.76,
+  "stop": 109.07,
+  "target": 111.14,
+  "risk_per_share": 0.69,
+  "shares": 4,
+  "result": "stop",
+  "exit": 109.07,
+  "exit_bar": "10:30",
+  "pnl_usd": -2.76,
+  "r": -1.0
+ },
+ {
+  "symbol": "PINS",
+  "date": "2026-12-11",
+  "result": "pas de signal",
+  "detail": "no close above the range high $20.96 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "PL",
+  "date": "2026-12-11",
+  "entry_time": "10:50 AM",
+  "entry": 11.4,
+  "stop": 10.95,
+  "target": 12.3,
+  "risk_per_share": 0.45,
+  "shares": 22,
+  "result": "sortie 15:55",
+  "exit": 11.69,
+  "exit_bar": "15:50",
+  "pnl_usd": 6.38,
+  "r": 0.64
  }
 ]

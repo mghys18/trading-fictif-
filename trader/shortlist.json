@@ -1,88 +1,88 @@
 {
- "date": "2026-12-11",
- "made_at_ny": "2026-12-10 18:54",
- "as_of": "2026-12-10 close",
+ "date": "2026-12-14",
+ "made_at_ny": "2026-12-11 17:13",
+ "as_of": "2026-12-11 close",
  "rule": "figure haussière, prix <= 518 $, les plus échangés",
  "symbols": [
+  {
+   "symbol": "SPCX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 144.76,
+   "rsi": 56.2
+  },
+  {
+   "symbol": "AVGO",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 350.8,
+   "rsi": 57.5
+  },
+  {
+   "symbol": "SHOP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 161.28,
+   "rsi": 61.1
+  },
+  {
+   "symbol": "NFLX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 61.89,
+   "rsi": 51.3
+  },
+  {
+   "symbol": "MRVL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 148.86,
+   "rsi": 45.2
+  },
+  {
+   "symbol": "SKHY",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 128.85,
+   "rsi": 48.8
+  },
   {
    "symbol": "APP",
    "setups": [
     "breakout_20d"
    ],
-   "price": 438.37,
-   "rsi": 65.1
+   "price": 448.53,
+   "rsi": 66.8
   },
   {
-   "symbol": "MOD",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 253.0,
-   "rsi": 81.8
-  },
-  {
-   "symbol": "HUM",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 425.25,
-   "rsi": 53.0
-  },
-  {
-   "symbol": "INSM",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 170.4,
-   "rsi": 81.2
-  },
-  {
-   "symbol": "VKTX",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 40.39,
-   "rsi": 72.1
-  },
-  {
-   "symbol": "RKT",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 14.87,
-   "rsi": 55.3
-  },
-  {
-   "symbol": "CPRT",
+   "symbol": "FER",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 31.95,
-   "rsi": 57.1
+   "price": 60.77,
+   "rsi": 54.5
   },
   {
-   "symbol": "BAH",
+   "symbol": "GE",
    "setups": [
     "breakout_20d"
    ],
-   "price": 109.76,
-   "rsi": 80.4
+   "price": 346.19,
+   "rsi": 60.4
   },
   {
-   "symbol": "PINS",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 20.39,
-   "rsi": 53.9
-  },
-  {
-   "symbol": "PL",
+   "symbol": "WDC",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 12.36,
-   "rsi": 50.9
+   "price": 303.89,
+   "rsi": 47.8
   }
  ]
 }
