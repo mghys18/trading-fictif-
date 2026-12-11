@@ -1,0 +1,182 @@
+[
+ {
+  "symbol": "AAPL",
+  "date": "2026-12-09",
+  "result": "pas de signal",
+  "detail": "no close above the range high $353.84 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-12-09",
+  "result": "pas de signal",
+  "detail": "no close above the range high $260.80 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "GOOG",
+  "date": "2026-12-09",
+  "result": "pas de signal",
+  "detail": "no close above the range high $280.88 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-09",
+  "entry_time": "10:45 AM",
+  "entry": 118.56,
+  "stop": 117.58,
+  "target": 120.52,
+  "risk_per_share": 0.98,
+  "shares": 4,
+  "result": "sortie 15:55",
+  "exit": 120.4,
+  "exit_bar": "15:50",
+  "pnl_usd": 7.36,
+  "r": 1.88
+ },
+ {
+  "symbol": "IBM",
+  "date": "2026-12-09",
+  "entry_time": "9:50 AM",
+  "entry": 289.43,
+  "stop": 286.33,
+  "target": 295.63,
+  "risk_per_share": 3.1,
+  "shares": 1,
+  "result": "stop",
+  "exit": 286.33,
+  "exit_bar": "10:25",
+  "pnl_usd": -3.1,
+  "r": -1.0
+ },
+ {
+  "symbol": "V",
+  "date": "2026-12-09",
+  "entry_time": "9:50 AM",
+  "entry": 440.21,
+  "stop": 436.96,
+  "target": 446.71,
+  "risk_per_share": 3.25,
+  "shares": 1,
+  "result": "sortie 15:55",
+  "exit": 439.64,
+  "exit_bar": "15:50",
+  "pnl_usd": -0.57,
+  "r": -0.18
+ },
+ {
+  "symbol": "FTNT",
+  "date": "2026-12-09",
+  "result": "pas de signal",
+  "detail": "no close above the range high $181.79 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-12-09",
+  "result": "pas de signal",
+  "detail": "no close above the range high $133.89 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "XOM",
+  "date": "2026-12-09",
+  "entry_time": "11:35 AM",
+  "entry": 164.25,
+  "stop": 163.24,
+  "target": 166.27,
+  "risk_per_share": 1.01,
+  "shares": 3,
+  "result": "stop",
+  "exit": 163.24,
+  "exit_bar": "12:40",
+  "pnl_usd": -3.03,
+  "r": -1.0
+ },
+ {
+  "symbol": "KO",
+  "date": "2026-12-09",
+  "result": "pas de signal",
+  "detail": "no close above the range high $97.18 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "SPCX",
+  "date": "2026-12-10",
+  "entry_time": "9:55 AM",
+  "entry": 141.84,
+  "stop": 139.9,
+  "target": 145.72,
+  "risk_per_share": 1.94,
+  "shares": 3,
+  "result": "stop",
+  "exit": 139.9,
+  "exit_bar": "10:25",
+  "pnl_usd": -5.82,
+  "r": -1.0
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $191.19 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "MRVL",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $156.56 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "APP",
+  "date": "2026-12-10",
+  "entry_time": "10:00 AM",
+  "entry": 450.86,
+  "stop": 440.1,
+  "target": 472.38,
+  "risk_per_share": 10.76,
+  "shares": 0,
+  "result": "non jouable",
+  "detail": "même 1 action dépasse la perte max ou le budget"
+ },
+ {
+  "symbol": "PANW",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $461.15 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $121.24 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "MOD",
+  "date": "2026-12-10",
+  "entry_time": "10:30 AM",
+  "entry": 252.31,
+  "stop": 251.79,
+  "target": 253.35,
+  "risk_per_share": 0.52,
+  "shares": 2,
+  "result": "sortie 15:55",
+  "exit": 252.89,
+  "exit_bar": "15:50",
+  "pnl_usd": 1.16,
+  "r": 1.12
+ },
+ {
+  "symbol": "V",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $438.12 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "HOOD",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $75.30 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "SHOP",
+  "date": "2026-12-10",
+  "result": "pas de signal",
+  "detail": "no close above the range high $155.38 by 15:30, the last time for a new entry"
+ }
+]

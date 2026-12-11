@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-10",
+ "as_of": "2026-12-09 close",
+ "rule": "figure haussière, prix <= 518 $, les plus échangés",
+ "symbols": [
+  {
+   "symbol": "SPCX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 137.98,
+   "rsi": 50.6
+  },
+  {
+   "symbol": "PLTR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 188.41,
+   "rsi": 60.9
+  },
+  {
+   "symbol": "MRVL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 153.88,
+   "rsi": 46.8
+  },
+  {
+   "symbol": "APP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 437.0,
+   "rsi": 64.9
+  },
+  {
+   "symbol": "PANW",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 455.87,
+   "rsi": 67.3
+  },
+  {
+   "symbol": "CSCO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 120.57,
+   "rsi": 72.6
+  },
+  {
+   "symbol": "MOD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 251.0,
+   "rsi": 81.6
+  },
+  {
+   "symbol": "V",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 439.72,
+   "rsi": 65.8
+  },
+  {
+   "symbol": "HOOD",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 74.35,
+   "rsi": 47.5
+  },
+  {
+   "symbol": "SHOP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 154.08,
+   "rsi": 58.4
+  }
+ ]
+}

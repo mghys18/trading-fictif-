@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-11",
+ "made_at_ny": "2026-12-10 18:54",
+ "as_of": "2026-12-10 close",
+ "rule": "figure haussière, prix <= 518 $, les plus échangés",
+ "symbols": [
+  {
+   "symbol": "APP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 438.37,
+   "rsi": 65.1
+  },
+  {
+   "symbol": "MOD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 253.0,
+   "rsi": 81.8
+  },
+  {
+   "symbol": "HUM",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 425.25,
+   "rsi": 53.0
+  },
+  {
+   "symbol": "INSM",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 170.4,
+   "rsi": 81.2
+  },
+  {
+   "symbol": "VKTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 40.39,
+   "rsi": 72.1
+  },
+  {
+   "symbol": "RKT",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 14.87,
+   "rsi": 55.3
+  },
+  {
+   "symbol": "CPRT",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 31.95,
+   "rsi": 57.1
+  },
+  {
+   "symbol": "BAH",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 109.76,
+   "rsi": 80.4
+  },
+  {
+   "symbol": "PINS",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 20.39,
+   "rsi": 53.9
+  },
+  {
+   "symbol": "PL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 12.36,
+   "rsi": 50.9
+  }
+ ]
+}
