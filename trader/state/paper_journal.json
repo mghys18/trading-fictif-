@@ -385,5 +385,101 @@
   "shares": 0,
   "result": "non jouable",
   "detail": "même 1 action dépasse la perte max ou le budget"
+ },
+ {
+  "symbol": "SPCX",
+  "date": "2026-12-15",
+  "result": "pas de signal",
+  "detail": "no close above the range high $149.44 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-15",
+  "result": "pas de signal",
+  "detail": "no close above the range high $121.05 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "SHOP",
+  "date": "2026-12-15",
+  "entry_time": "10:20 AM",
+  "entry": 170.79,
+  "stop": 168.24,
+  "target": 175.89,
+  "risk_per_share": 2.55,
+  "shares": 3,
+  "result": "stop",
+  "exit": 168.24,
+  "exit_bar": "14:00",
+  "pnl_usd": -7.65,
+  "r": -1.0
+ },
+ {
+  "symbol": "APP",
+  "date": "2026-12-15",
+  "entry_time": "11:55 AM",
+  "entry": 439.14,
+  "stop": 432.3,
+  "target": 452.82,
+  "risk_per_share": 6.84,
+  "shares": 1,
+  "result": "stop",
+  "exit": 432.3,
+  "exit_bar": "15:20",
+  "pnl_usd": -6.84,
+  "r": -1.0
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-12-15",
+  "result": "pas de signal",
+  "detail": "no close above the range high $134.39 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "LSCC",
+  "date": "2026-12-15",
+  "entry_time": "1:05 PM",
+  "entry": 160.99,
+  "stop": 158.19,
+  "target": 166.59,
+  "risk_per_share": 2.8,
+  "shares": 3,
+  "result": "stop",
+  "exit": 158.19,
+  "exit_bar": "15:15",
+  "pnl_usd": -8.4,
+  "r": -1.0
+ },
+ {
+  "symbol": "MCD",
+  "date": "2026-12-15",
+  "result": "pas de signal",
+  "detail": "no close above the range high $288.78 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "AMGN",
+  "date": "2026-12-15",
+  "result": "pas de signal",
+  "detail": "no close above the range high $475.73 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "TJX",
+  "date": "2026-12-15",
+  "result": "pas de signal",
+  "detail": "no close above the range high $138.29 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "ANET",
+  "date": "2026-12-15",
+  "entry_time": "11:10 AM",
+  "entry": 194.31,
+  "stop": 191.59,
+  "target": 199.75,
+  "risk_per_share": 2.72,
+  "shares": 2,
+  "result": "stop",
+  "exit": 191.59,
+  "exit_bar": "12:10",
+  "pnl_usd": -5.44,
+  "r": -1.0
  }
 ]
