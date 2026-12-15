@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-15",
+ "made_at_ny": "2026-12-15 09:13",
+ "as_of": "2026-12-14 close",
+ "rule": "figure haussière, prix <= 518 $, les plus échangés",
+ "symbols": [
+  {
+   "symbol": "SPCX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 146.95,
+   "rsi": 58.1
+  },
+  {
+   "symbol": "CSCO",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 119.01,
+   "rsi": 67.2
+  },
+  {
+   "symbol": "SHOP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 164.23,
+   "rsi": 62.9
+  },
+  {
+   "symbol": "APP",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 431.93,
+   "rsi": 61.1
+  },
+  {
+   "symbol": "DIS",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 132.21,
+   "rsi": 70.2
+  },
+  {
+   "symbol": "LSCC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 153.72,
+   "rsi": 69.3
+  },
+  {
+   "symbol": "MCD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 287.52,
+   "rsi": 65.6
+  },
+  {
+   "symbol": "AMGN",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 474.83,
+   "rsi": 56.3
+  },
+  {
+   "symbol": "TJX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 138.39,
+   "rsi": 51.1
+  },
+  {
+   "symbol": "ANET",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 189.23,
+   "rsi": 51.0
+  }
+ ]
+}
