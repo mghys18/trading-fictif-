@@ -481,5 +481,71 @@
   "exit_bar": "12:10",
   "pnl_usd": -5.44,
   "r": -1.0
+ },
+ {
+  "symbol": "SPCX",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $151.00 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $115.58 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "NET",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $357.50 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $121.89 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "SHOP",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $169.63 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "APP",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $463.00 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "DIS",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $126.74 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "SNOW",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $284.69 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "HUM",
+  "date": "2026-12-16",
+  "entry_time": "9:55 AM",
+  "entry": 422.19,
+  "stop": 408.79,
+  "target": 448.99,
+  "risk_per_share": 13.4,
+  "shares": 0,
+  "result": "non jouable",
+  "detail": "même 1 action dépasse la perte max ou le budget"
+ },
+ {
+  "symbol": "RKLB",
+  "date": "2026-12-16",
+  "result": "pas de signal",
+  "detail": "no close above the range high $56.62 by 15:30, the last time for a new entry"
  }
 ]

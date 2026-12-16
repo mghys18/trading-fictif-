@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-17",
+ "made_at_ny": "2026-12-16 17:14",
+ "as_of": "2026-12-16 close",
+ "rule": "figure haussière, prix <= 518 $, les plus échangés",
+ "symbols": [
+  {
+   "symbol": "AMD",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 454.45,
+   "rsi": 49.7
+  },
+  {
+   "symbol": "AVGO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 360.68,
+   "rsi": 60.3
+  },
+  {
+   "symbol": "SNDK",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 92.01,
+   "rsi": 44.7
+  },
+  {
+   "symbol": "CSCO",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 120.15,
+   "rsi": 67.8
+  },
+  {
+   "symbol": "CRWV",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 47.16,
+   "rsi": 48.8
+  },
+  {
+   "symbol": "PLTR",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 182.96,
+   "rsi": 55.7
+  },
+  {
+   "symbol": "NFLX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 59.6,
+   "rsi": 45.2
+  },
+  {
+   "symbol": "APP",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 448.21,
+   "rsi": 64.5
+  },
+  {
+   "symbol": "WDC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 347.8,
+   "rsi": 58.2
+  },
+  {
+   "symbol": "IBM",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 267.77,
+   "rsi": 56.8
+  }
+ ]
+}
