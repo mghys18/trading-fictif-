@@ -1,88 +1,88 @@
 {
- "date": "2026-12-17",
- "made_at_ny": "2026-12-16 17:14",
- "as_of": "2026-12-16 close",
+ "date": "2026-12-18",
+ "made_at_ny": "2026-12-17 17:13",
+ "as_of": "2026-12-17 close",
  "rule": "figure haussière, prix <= 518 $, les plus échangés",
  "symbols": [
   {
-   "symbol": "AMD",
+   "symbol": "SPCX",
    "setups": [
-    "reclaim_ma20"
+    "breakout_20d"
    ],
-   "price": 454.45,
-   "rsi": 49.7
+   "price": 152.41,
+   "rsi": 61.5
   },
   {
    "symbol": "AVGO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 360.68,
-   "rsi": 60.3
+   "price": 389.05,
+   "rsi": 67.1
   },
   {
-   "symbol": "SNDK",
+   "symbol": "AMZN",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 92.01,
-   "rsi": 44.7
+   "price": 259.43,
+   "rsi": 53.3
+  },
+  {
+   "symbol": "GOOGL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 279.92,
+   "rsi": 47.6
+  },
+  {
+   "symbol": "MRNA",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 242.05,
+   "rsi": 54.4
+  },
+  {
+   "symbol": "INTC",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 58.59,
+   "rsi": 48.5
+  },
+  {
+   "symbol": "MRVL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 176.69,
+   "rsi": 58.8
+  },
+  {
+   "symbol": "TSM",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 357.07,
+   "rsi": 50.1
+  },
+  {
+   "symbol": "ORCL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 120.01,
+   "rsi": 58.9
   },
   {
    "symbol": "CSCO",
    "setups": [
-    "bull_flag"
-   ],
-   "price": 120.15,
-   "rsi": 67.8
-  },
-  {
-   "symbol": "CRWV",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 47.16,
-   "rsi": 48.8
-  },
-  {
-   "symbol": "PLTR",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 182.96,
-   "rsi": 55.7
-  },
-  {
-   "symbol": "NFLX",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 59.6,
-   "rsi": 45.2
-  },
-  {
-   "symbol": "APP",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 448.21,
-   "rsi": 64.5
-  },
-  {
-   "symbol": "WDC",
-   "setups": [
     "breakout_20d"
    ],
-   "price": 347.8,
-   "rsi": 58.2
-  },
-  {
-   "symbol": "IBM",
-   "setups": [
-    "bull_flag"
-   ],
-   "price": 267.77,
-   "rsi": 56.8
+   "price": 125.22,
+   "rsi": 72.2
   }
  ]
 }
