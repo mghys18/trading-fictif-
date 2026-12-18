@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-21",
+ "made_at_ny": "2026-12-18 17:13",
+ "as_of": "2026-12-18 close",
+ "rule": "figure haussière, prix <= 518 $, les plus échangés",
+ "symbols": [
+  {
+   "symbol": "SPCX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 154.0,
+   "rsi": 62.7
+  },
+  {
+   "symbol": "NVDA",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 141.22,
+   "rsi": 46.1
+  },
+  {
+   "symbol": "AVGO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 391.05,
+   "rsi": 67.5
+  },
+  {
+   "symbol": "AMZN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 264.38,
+   "rsi": 57.0
+  },
+  {
+   "symbol": "TSLA",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 393.33,
+   "rsi": 55.3
+  },
+  {
+   "symbol": "AMD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 512.84,
+   "rsi": 57.5
+  },
+  {
+   "symbol": "GOOG",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 278.61,
+   "rsi": 48.9
+  },
+  {
+   "symbol": "CSCO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 130.97,
+   "rsi": 76.1
+  },
+  {
+   "symbol": "TXN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 299.9,
+   "rsi": 56.6
+  },
+  {
+   "symbol": "PLTR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 204.26,
+   "rsi": 67.7
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
- "made_at_ny": "2026-12-17 17:13",
- "as_of": "2026-12-17 close",
+ "date": "2026-12-21",
+ "made_at_ny": "2026-12-18 17:13",
+ "as_of": "2026-12-18 close",
  "rule": "figure haussière, prix <= 518 $, les plus échangés",
  "symbols": [
   {
@@ -9,80 +9,80 @@
    "setups": [
     "breakout_20d"
    ],
-   "price": 152.41,
-   "rsi": 61.5
+   "price": 154.0,
+   "rsi": 62.7
+  },
+  {
+   "symbol": "NVDA",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 141.22,
+   "rsi": 46.1
   },
   {
    "symbol": "AVGO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 389.05,
-   "rsi": 67.1
+   "price": 391.05,
+   "rsi": 67.5
   },
   {
    "symbol": "AMZN",
    "setups": [
-    "reclaim_ma20"
+    "breakout_20d"
    ],
-   "price": 259.43,
-   "rsi": 53.3
+   "price": 264.38,
+   "rsi": 57.0
   },
   {
-   "symbol": "GOOGL",
+   "symbol": "TSLA",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 279.92,
-   "rsi": 47.6
+   "price": 393.33,
+   "rsi": 55.3
   },
   {
-   "symbol": "MRNA",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 242.05,
-   "rsi": 54.4
-  },
-  {
-   "symbol": "INTC",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 58.59,
-   "rsi": 48.5
-  },
-  {
-   "symbol": "MRVL",
+   "symbol": "AMD",
    "setups": [
     "breakout_20d"
    ],
-   "price": 176.69,
-   "rsi": 58.8
+   "price": 512.84,
+   "rsi": 57.5
   },
   {
-   "symbol": "TSM",
+   "symbol": "GOOG",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 357.07,
-   "rsi": 50.1
-  },
-  {
-   "symbol": "ORCL",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 120.01,
-   "rsi": 58.9
+   "price": 278.61,
+   "rsi": 48.9
   },
   {
    "symbol": "CSCO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 125.22,
-   "rsi": 72.2
+   "price": 130.97,
+   "rsi": 76.1
+  },
+  {
+   "symbol": "TXN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 299.9,
+   "rsi": 56.6
+  },
+  {
+   "symbol": "PLTR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 204.26,
+   "rsi": 67.7
   }
  ]
 }
