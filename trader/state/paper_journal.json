@@ -880,5 +880,119 @@
   "date": "2026-12-21",
   "result": "pas de signal",
   "detail": "no close above the range high $210.97 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-12-22",
+  "entry_time": "10:20 AM",
+  "entry": 271.68,
+  "stop": 270.76,
+  "target": 273.52,
+  "risk_per_share": 0.92,
+  "shares": 1,
+  "result": "stop",
+  "exit": 270.76,
+  "exit_bar": "11:35",
+  "pnl_usd": -0.92,
+  "r": -1.0
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2026-12-22",
+  "entry_time": "2:35 PM",
+  "entry": 388.1,
+  "stop": 384.7,
+  "target": 394.9,
+  "risk_per_share": 3.4,
+  "shares": 1,
+  "result": "sortie 15:55",
+  "exit": 387.17,
+  "exit_bar": "15:50",
+  "pnl_usd": -0.93,
+  "r": -0.27
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-12-22",
+  "result": "pas de signal",
+  "detail": "no close above the range high $206.22 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-22",
+  "result": "pas de signal",
+  "detail": "no close above the range high $131.43 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "SHOP",
+  "date": "2026-12-22",
+  "entry_time": "9:50 AM",
+  "entry": 174.93,
+  "stop": 172.77,
+  "target": 179.25,
+  "risk_per_share": 2.16,
+  "shares": 2,
+  "result": "sortie 15:55",
+  "exit": 176.6,
+  "exit_bar": "15:50",
+  "pnl_usd": 3.34,
+  "r": 0.77
+ },
+ {
+  "symbol": "PANW",
+  "date": "2026-12-22",
+  "entry_time": "10:20 AM",
+  "entry": 492.27,
+  "stop": 487.79,
+  "target": 501.23,
+  "risk_per_share": 4.48,
+  "shares": 1,
+  "result": "sortie 15:55",
+  "exit": 491.9,
+  "exit_bar": "15:50",
+  "pnl_usd": -0.37,
+  "r": -0.08
+ },
+ {
+  "symbol": "ORCL",
+  "date": "2026-12-22",
+  "entry_time": "10:25 AM",
+  "entry": 118.39,
+  "stop": 117.26,
+  "target": 120.65,
+  "risk_per_share": 1.13,
+  "shares": 4,
+  "result": "stop",
+  "exit": 117.26,
+  "exit_bar": "10:55",
+  "pnl_usd": -4.52,
+  "r": -1.0
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-12-22",
+  "result": "pas de signal",
+  "detail": "no close above the range high $64.24 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "APP",
+  "date": "2026-12-22",
+  "entry_time": "10:20 AM",
+  "entry": 501.2,
+  "stop": 495.83,
+  "target": 511.94,
+  "risk_per_share": 5.37,
+  "shares": 1,
+  "result": "stop",
+  "exit": 495.83,
+  "exit_bar": "11:20",
+  "pnl_usd": -5.37,
+  "r": -1.0
+ },
+ {
+  "symbol": "BAC",
+  "date": "2026-12-22",
+  "result": "pas de signal",
+  "detail": "no close above the range high $47.17 by 15:30, the last time for a new entry"
  }
 ]

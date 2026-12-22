@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
- "made_at_ny": "2026-12-22 09:13",
- "as_of": "2026-12-21 close",
+ "date": "2026-12-23",
+ "made_at_ny": "2026-12-22 17:13",
+ "as_of": "2026-12-22 close",
  "rule": "figure haussière, prix <= 518 $, les plus échangés",
  "symbols": [
   {
@@ -9,81 +9,80 @@
    "setups": [
     "breakout_20d"
    ],
-   "price": 269.62,
-   "rsi": 60.7
-  },
-  {
-   "symbol": "AVGO",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 399.79,
-   "rsi": 69.3
-  },
-  {
-   "symbol": "PLTR",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 207.04,
-   "rsi": 68.9
-  },
-  {
-   "symbol": "CSCO",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 131.5,
-   "rsi": 76.6
+   "price": 272.83,
+   "rsi": 62.9
   },
   {
    "symbol": "SHOP",
    "setups": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "price": 173.65,
-   "rsi": 67.0
-  },
-  {
-   "symbol": "PANW",
-   "setups": [
     "breakout_20d"
    ],
-   "price": 493.26,
-   "rsi": 71.0
-  },
-  {
-   "symbol": "ORCL",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 120.98,
-   "rsi": 59.6
-  },
-  {
-   "symbol": "NFLX",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 63.07,
-   "rsi": 56.7
+   "price": 176.01,
+   "rsi": 68.5
   },
   {
    "symbol": "APP",
    "setups": [
     "breakout_20d"
    ],
-   "price": 496.16,
-   "rsi": 72.7
+   "price": 497.6,
+   "rsi": 73.1
   },
   {
-   "symbol": "BAC",
+   "symbol": "XOM",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 46.9,
-   "rsi": 46.5
+   "price": 158.67,
+   "rsi": 49.6
+  },
+  {
+   "symbol": "NFLX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 63.2,
+   "rsi": 57.2
+  },
+  {
+   "symbol": "CVX",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 208.29,
+   "rsi": 51.6
+  },
+  {
+   "symbol": "MP",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 40.83,
+   "rsi": 59.8
+  },
+  {
+   "symbol": "PG",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 173.94,
+   "rsi": 57.1
+  },
+  {
+   "symbol": "COP",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 135.24,
+   "rsi": 52.9
+  },
+  {
+   "symbol": "VZ",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 50.41,
+   "rsi": 69.3
   }
  ]
 }
