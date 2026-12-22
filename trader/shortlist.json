@@ -1,88 +1,89 @@
 {
- "date": "2026-12-21",
- "made_at_ny": "2026-12-18 17:13",
- "as_of": "2026-12-18 close",
+ "date": "2026-12-22",
+ "made_at_ny": "2026-12-22 09:13",
+ "as_of": "2026-12-21 close",
  "rule": "figure haussière, prix <= 518 $, les plus échangés",
  "symbols": [
   {
-   "symbol": "SPCX",
+   "symbol": "AMZN",
    "setups": [
     "breakout_20d"
    ],
-   "price": 154.0,
-   "rsi": 62.7
-  },
-  {
-   "symbol": "NVDA",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 141.22,
-   "rsi": 46.1
+   "price": 269.62,
+   "rsi": 60.7
   },
   {
    "symbol": "AVGO",
    "setups": [
     "breakout_20d"
    ],
-   "price": 391.05,
-   "rsi": 67.5
-  },
-  {
-   "symbol": "AMZN",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 264.38,
-   "rsi": 57.0
-  },
-  {
-   "symbol": "TSLA",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 393.33,
-   "rsi": 55.3
-  },
-  {
-   "symbol": "AMD",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 512.84,
-   "rsi": 57.5
-  },
-  {
-   "symbol": "GOOG",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 278.61,
-   "rsi": 48.9
-  },
-  {
-   "symbol": "CSCO",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 130.97,
-   "rsi": 76.1
-  },
-  {
-   "symbol": "TXN",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 299.9,
-   "rsi": 56.6
+   "price": 399.79,
+   "rsi": 69.3
   },
   {
    "symbol": "PLTR",
    "setups": [
     "breakout_20d"
    ],
-   "price": 204.26,
-   "rsi": 67.7
+   "price": 207.04,
+   "rsi": 68.9
+  },
+  {
+   "symbol": "CSCO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 131.5,
+   "rsi": 76.6
+  },
+  {
+   "symbol": "SHOP",
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "price": 173.65,
+   "rsi": 67.0
+  },
+  {
+   "symbol": "PANW",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 493.26,
+   "rsi": 71.0
+  },
+  {
+   "symbol": "ORCL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 120.98,
+   "rsi": 59.6
+  },
+  {
+   "symbol": "NFLX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 63.07,
+   "rsi": 56.7
+  },
+  {
+   "symbol": "APP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 496.16,
+   "rsi": 72.7
+  },
+  {
+   "symbol": "BAC",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 46.9,
+   "rsi": 46.5
   }
  ]
 }

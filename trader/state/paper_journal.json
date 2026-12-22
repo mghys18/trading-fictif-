@@ -811,5 +811,74 @@
   "exit_bar": "15:50",
   "pnl_usd": 3.45,
   "r": 0.52
+ },
+ {
+  "symbol": "SPCX",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $156.76 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "NVDA",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $145.93 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "AVGO",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $403.00 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $269.54 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "TSLA",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $406.20 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "AMD",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $514.30 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "GOOG",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $292.66 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "CSCO",
+  "date": "2026-12-21",
+  "entry_time": "12:50 PM",
+  "entry": 131.95,
+  "stop": 131.04,
+  "target": 133.77,
+  "risk_per_share": 0.91,
+  "shares": 3,
+  "result": "sortie 15:55",
+  "exit": 131.33,
+  "exit_bar": "15:50",
+  "pnl_usd": -1.86,
+  "r": -0.68
+ },
+ {
+  "symbol": "TXN",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $298.33 by 15:30, the last time for a new entry"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-12-21",
+  "result": "pas de signal",
+  "detail": "no close above the range high $210.97 by 15:30, the last time for a new entry"
  }
 ]
