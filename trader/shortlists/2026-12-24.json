@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-24",
+ "made_at_ny": "2026-12-23 17:14",
+ "as_of": "2026-12-23 close",
+ "rule": "figure haussière, prix <= 518 $, les plus échangés",
+ "symbols": [
+  {
+   "symbol": "SPCX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 154.91,
+   "rsi": 62.6
+  },
+  {
+   "symbol": "AMZN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 273.24,
+   "rsi": 63.2
+  },
+  {
+   "symbol": "MSFT",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 460.21,
+   "rsi": 46.8
+  },
+  {
+   "symbol": "PLTR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 207.83,
+   "rsi": 69.2
+  },
+  {
+   "symbol": "CRWV",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 55.74,
+   "rsi": 57.4
+  },
+  {
+   "symbol": "NFLX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 64.75,
+   "rsi": 61.2
+  },
+  {
+   "symbol": "APP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 496.49,
+   "rsi": 72.9
+  },
+  {
+   "symbol": "MP",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 40.08,
+   "rsi": 58.3
+  },
+  {
+   "symbol": "PANW",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 496.6,
+   "rsi": 71.4
+  },
+  {
+   "symbol": "V",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 440.76,
+   "rsi": 62.8
+  }
+ ]
+}
