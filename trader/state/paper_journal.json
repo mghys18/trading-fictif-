@@ -1135,5 +1135,119 @@
   "exit_bar": "10:10",
   "pnl_usd": -2.4,
   "r": -1.0
+ },
+ {
+  "symbol": "SPCX",
+  "date": "2026-12-24",
+  "result": "pas de signal",
+  "detail": "no close above the range high $157.20 by 12:30, the last time for a new entry (1:00 p.m. early close today)"
+ },
+ {
+  "symbol": "AMZN",
+  "date": "2026-12-24",
+  "result": "pas de signal",
+  "detail": "no close above the range high $275.58 by 12:30, the last time for a new entry (1:00 p.m. early close today)"
+ },
+ {
+  "symbol": "MSFT",
+  "date": "2026-12-24",
+  "result": "pas de signal",
+  "detail": "no close above the range high $465.98 by 12:30, the last time for a new entry (1:00 p.m. early close today)"
+ },
+ {
+  "symbol": "PLTR",
+  "date": "2026-12-24",
+  "entry_time": "9:55 AM",
+  "entry": 209.36,
+  "stop": 208.14,
+  "target": 211.8,
+  "risk_per_share": 1.22,
+  "shares": 2,
+  "result": "stop",
+  "exit": 208.14,
+  "exit_bar": "10:00",
+  "pnl_usd": -2.44,
+  "r": -1.0
+ },
+ {
+  "symbol": "CRWV",
+  "date": "2026-12-24",
+  "entry_time": "9:55 AM",
+  "entry": 56.84,
+  "stop": 55.75,
+  "target": 59.02,
+  "risk_per_share": 1.09,
+  "shares": 9,
+  "result": "dernière barre dispo",
+  "exit": 56.9,
+  "exit_bar": "13:00",
+  "pnl_usd": 0.54,
+  "r": 0.06
+ },
+ {
+  "symbol": "NFLX",
+  "date": "2026-12-24",
+  "entry_time": "11:10 AM",
+  "entry": 65.64,
+  "stop": 65.21,
+  "target": 66.5,
+  "risk_per_share": 0.43,
+  "shares": 7,
+  "result": "dernière barre dispo",
+  "exit": 65.63,
+  "exit_bar": "13:00",
+  "pnl_usd": -0.07,
+  "r": -0.02
+ },
+ {
+  "symbol": "APP",
+  "date": "2026-12-24",
+  "result": "pas de signal",
+  "detail": "no close above the range high $509.68 by 12:30, the last time for a new entry (1:00 p.m. early close today)"
+ },
+ {
+  "symbol": "MP",
+  "date": "2026-12-24",
+  "entry_time": "10:00 AM",
+  "entry": 38.7,
+  "stop": 37.59,
+  "target": 40.92,
+  "risk_per_share": 1.11,
+  "shares": 9,
+  "result": "objectif",
+  "exit": 40.92,
+  "exit_bar": "12:40",
+  "pnl_usd": 19.98,
+  "r": 2.0
+ },
+ {
+  "symbol": "PANW",
+  "date": "2026-12-24",
+  "entry_time": "9:55 AM",
+  "entry": 505.42,
+  "stop": 500.82,
+  "target": 514.62,
+  "risk_per_share": 4.6,
+  "shares": 1,
+  "result": "stop",
+  "exit": 500.82,
+  "exit_bar": "11:40",
+  "pnl_usd": -4.6,
+  "r": -1.0
+ },
+ {
+  "symbol": "V",
+  "date": "2026-12-24",
+  "entry_time": "10:05 AM",
+  "entry": 446.32,
+  "stop": 444.13,
+  "target": 450.7,
+  "risk_per_share": 2.19,
+  "shares": 1,
+  "result": "dernière barre dispo",
+  "exit": 447.07,
+  "exit_bar": "13:00",
+  "pnl_usd": 0.75,
+  "r": 0.34
  }
 ]

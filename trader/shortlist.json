@@ -1,7 +1,7 @@
 {
- "date": "2026-12-24",
- "made_at_ny": "2026-12-23 17:14",
- "as_of": "2026-12-23 close",
+ "date": "2026-12-28",
+ "made_at_ny": "2026-12-25 03:13",
+ "as_of": "2026-12-24 close",
  "rule": "figure haussière, prix <= 518 $, les plus échangés",
  "symbols": [
   {
@@ -9,80 +9,81 @@
    "setups": [
     "breakout_20d"
    ],
-   "price": 154.91,
-   "rsi": 62.6
+   "price": 155.15,
+   "rsi": 62.3
+  },
+  {
+   "symbol": "AAPL",
+   "setups": [
+    "reclaim_ma20"
+   ],
+   "price": 345.67,
+   "rsi": 52.9
+  },
+  {
+   "symbol": "AVGO",
+   "setups": [
+    "bull_flag"
+   ],
+   "price": 398.38,
+   "rsi": 66.4
   },
   {
    "symbol": "AMZN",
    "setups": [
     "breakout_20d"
    ],
-   "price": 273.24,
-   "rsi": 63.2
+   "price": 274.21,
+   "rsi": 63.8
   },
   {
-   "symbol": "MSFT",
+   "symbol": "WMT",
    "setups": [
     "reclaim_ma20"
    ],
-   "price": 460.21,
-   "rsi": 46.8
+   "price": 124.71,
+   "rsi": 52.5
   },
   {
    "symbol": "PLTR",
    "setups": [
     "breakout_20d"
    ],
-   "price": 207.83,
-   "rsi": 69.2
+   "price": 208.16,
+   "rsi": 68.8
   },
   {
    "symbol": "CRWV",
    "setups": [
     "breakout_20d"
    ],
-   "price": 55.74,
-   "rsi": 57.4
-  },
-  {
-   "symbol": "NFLX",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 64.75,
-   "rsi": 61.2
-  },
-  {
-   "symbol": "APP",
-   "setups": [
-    "breakout_20d"
-   ],
-   "price": 496.49,
-   "rsi": 72.9
-  },
-  {
-   "symbol": "MP",
-   "setups": [
-    "reclaim_ma20"
-   ],
-   "price": 40.08,
-   "rsi": 58.3
+   "price": 57.05,
+   "rsi": 58.2
   },
   {
    "symbol": "PANW",
    "setups": [
     "breakout_20d"
    ],
-   "price": 496.6,
-   "rsi": 71.4
+   "price": 500.95,
+   "rsi": 72.3
   },
   {
-   "symbol": "V",
+   "symbol": "CSCO",
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "price": 133.23,
+   "rsi": 76.7
+  },
+  {
+   "symbol": "NFLX",
    "setups": [
     "breakout_20d"
    ],
-   "price": 440.76,
-   "rsi": 62.8
+   "price": 65.59,
+   "rsi": 63.7
   }
  ]
 }
